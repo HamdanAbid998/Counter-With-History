@@ -1,0 +1,91 @@
+:root {
+  --text: #000000;
+  --bg: #ffffff;
+  --border: #f0eff2;
+  --code-bg: #f8f7f2;
+
+  /* Typography Stacks */
+  --sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --mono: ui-monospace, 'Cascadia Code', monospace;
+
+  /* Global Base Styles */
+  font-family: var(--sans);
+  font-size: 20px;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 24px;
+  text-align: center;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+/* Primary Interaction - Buttons */
+button, 
+.button-link {
+  font-family: var(--sans);
+  font-size: 22px;
+  font-weight: 600;
+  padding: 16px 32px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+  cursor: pointer;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+/* The Hero Number */
+.counter {
+  font-family: var(--mono);
+  font-size: 64px;
+  font-weight: 700;
+  margin: 20px 0;
+}
+
+/* History List Styling */
+.history-item {
+  font-family: var(--mono);
+  font-size: 18px;
+  padding: 12px 20px;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  opacity: 0.8;
+}
+
+/* Main Title */
+h1 {
+  font-size: 72px;
+  font-weight: 800;
+  letter-spacing: -3px;
+  margin-bottom: 40px;
+}
+
+/* Technical/Small Data Labels */
+code {
+  font-size: 18px;
+  padding: 6px 12px;
+  background: var(--code-bg);
+  border-radius: 8px;
+}
+
+/* Mobile Scaling */
+@media (max-width: 768px) {
+  h1 { font-size: 44px; }
+  button { width: 100%; font-size: 20px; }
+  .counter { font-size: 48px; }
+}
